@@ -4815,3 +4815,7 @@ harshithap2000-dai_deprivation"
 "MOGGER DINO"
 
 ![](000_dogukan_cengiz_dino.png)
+
+"Kazybekkh_orpheus_robot_arm"
+
+![](Kazybekkh_orpheus_robot_arm.png)
