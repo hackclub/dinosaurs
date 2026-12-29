@@ -30,7 +30,7 @@ _The Dinosaur Who Can Never Look Back_
 
 "suit dino"
 
-![](Snowfall129_dino.png)
+![](snowfall129_dino.png)
 
 "orakzai_dino"
 
