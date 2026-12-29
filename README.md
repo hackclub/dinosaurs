@@ -4831,3 +4831,12 @@ harshithap2000-dai_deprivation"
 "xartei_dinocat"
 
 ![](xartei_dinocat.png)
+
+
+"Hammad_hab_dino"
+
+![](Hammad_hab_orpehius.png)
+
+"Orph, by Construction"
+
+![](orph_by_construction.png)
