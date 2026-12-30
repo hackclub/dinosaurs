@@ -40,6 +40,10 @@ _The Dinosaur Who Can Never Look Back_
 
 ![](Casper_Feehily_itsadinobro.png)
 
+"Shaurya's_whoa_dino"
+
+![](Shaurya_ey_dino_whoa.png)
+
 "onetwothird_dino"
 
 ![](onetwothird_dino.png)
